@@ -362,6 +362,12 @@ const messages = {
 };
 
 const rtlLanguages = new Set(["ar", "ur", "fa"]);
+const posterLocales = {
+  en: "en",
+  id: "id",
+  ar: "ar",
+  "zh-Hans": "zh-Hans"
+};
 const languageSelect = document.querySelector("[data-language-select]");
 const browserLanguage = navigator.language || "en";
 const savedLanguage = localStorage.getItem("dailyzikr-site-language");
@@ -384,6 +390,12 @@ function setLanguage(language) {
   if (languageSelect) {
     languageSelect.value = active;
   }
+
+  const posterLocale = posterLocales[active] || "en";
+  document.querySelectorAll("[data-poster-index]").forEach((image) => {
+    const index = image.getAttribute("data-poster-index");
+    image.src = `posters/${posterLocale}/${index}.webp`;
+  });
 
   localStorage.setItem("dailyzikr-site-language", active);
 }
