@@ -1,6 +1,6 @@
 # Daily Zikr
 
-Daily Zikr is a private Islamic practice utility for iPhone. It combines a small source-backed daily adhkar collection, a calm tasbih / misbaha counter, and Qibla direction.
+Daily Zikr is a private daily practice utility for iPhone. It combines a small source-backed daily collection, a calm tasbih / misbaha counter, and Qibla direction.
 
 ## Public Links
 
@@ -11,7 +11,7 @@ Daily Zikr is a private Islamic practice utility for iPhone. It combines a small
 
 ## App Summary
 
-- Daily adhkar cards with Arabic, transliteration, and available meanings.
+- Daily practice cards with Arabic, transliteration, and available meanings.
 - Tasbih routines for 33, 99, and 100-bead counting.
 - Daily history and practice statistics stored on device.
 - Qibla direction with location requested only on the Qibla screen.
@@ -20,7 +20,7 @@ Daily Zikr is a private Islamic practice utility for iPhone. It combines a small
 
 ## Content Transparency
 
-Daily Zikr separates app UI language from religious text language. Religious text meanings are shown only where source-backed content is available. User-added dhikr entries stay private on the device and are not represented as reviewed Daily Zikr source text.
+Daily Zikr separates app UI language from practice text availability. Practice meanings are shown only where source-backed content is available. User-added entries stay private on the device and are not represented as reviewed Daily Zikr content.
 
 ## Privacy
 
