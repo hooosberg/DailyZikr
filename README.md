@@ -1,5 +1,8 @@
 # Daily Zikr
 
+> [!NOTE]
+> **Official Support Site & Legal Hub (Closed-Source App)**: This public repository hosts the static support website, privacy policy, and terms of use for **Daily Zikr**. The native Swift iOS/iPadOS application source code is proprietary and maintained privately.
+
 Daily Zikr is a private daily practice utility for iPhone. It combines a small source-backed daily collection, a calm tasbih / misbaha counter, and Qibla direction.
 
 ## Public Links
